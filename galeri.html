@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri - SweetBakery</title>
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="wisnu_header">
+    <div class="wisnu_container wisnu_navbar">
+      <a href="index.html" class="wisnu_logo"><img src="img/logo.png" alt="Logo SweetBakery" class="wisnu_logo_img"><span>SweetBakery</span></a>
+      <button id="wisnu_tombol_menu" aria-label="Buka menu">☰</button>
+      <nav id="wisnu_menu">
+        <a href="index.html">Beranda</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="produk.html">Produk</a>
+        <a href="galeri.html" class="wisnu_aktif">Galeri</a>
+        <a href="berita.html">Berita</a>
+        <a href="faq.html">FAQ</a>
+        <a href="kontak.html">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="wisnu_judul_halaman">
+    <div class="wisnu_container"><h1>Galeri</h1></div>
+  </section>
+
+  <section class="wisnu_bagian">
+    <div class="wisnu_container">
+      <p class="wisnu_info">Klik salah satu kotak untuk memperbesar.</p>
+      <div class="wisnu_galeri">
+        <div class="wisnu_foto" data-teks="Kue Ulang Tahun Hias Kupu-kupu"><img src="img/kue-ulang-tahun.png" alt="Kue Ulang Tahun Hias Kupu-kupu"></div>
+        <div class="wisnu_foto" data-teks="Strawberry Cake"><img src="img/strawberry-cake.png" alt="Strawberry Cake"></div>
+        <div class="wisnu_foto" data-teks="Cupcake Warna-warni"><img src="img/cupcake.png" alt="Cupcake Warna-warni"></div>
+        <div class="wisnu_foto" data-teks="Brownies Aneka Topping"><img src="img/brownies.png" alt="Brownies Aneka Topping"></div>
+        <div class="wisnu_foto" data-teks="Cookies Cokelat"><img src="img/cookies.png" alt="Cookies Cokelat"></div>
+        <div class="wisnu_foto" data-teks="Cheesecake Berry"><img src="img/cheesecake.png" alt="Cheesecake Berry"></div>
+      </div>
+    </div>
+  </section>
+
+  <div id="wisnu_lightbox">
+    <div id="wisnu_lightbox_isi"></div>
+    <p id="wisnu_lightbox_teks"></p>
+  </div>
+
+  <footer id="wisnu_footer">
+    <p>&copy; 2026 SweetBakery. Semua hak dilindungi.</p>
+  </footer>
+  <button id="wisnu_ke_atas" aria-label="Kembali ke atas">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>

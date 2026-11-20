@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontak - SweetBakery</title>
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="wisnu_header">
+    <div class="wisnu_container wisnu_navbar">
+      <a href="index.html" class="wisnu_logo"><img src="img/logo.png" alt="Logo SweetBakery" class="wisnu_logo_img"><span>SweetBakery</span></a>
+      <button id="wisnu_tombol_menu" aria-label="Buka menu">☰</button>
+      <nav id="wisnu_menu">
+        <a href="index.html">Beranda</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="produk.html">Produk</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="berita.html">Berita</a>
+        <a href="faq.html">FAQ</a>
+        <a href="kontak.html" class="wisnu_aktif">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="wisnu_judul_halaman">
+    <div class="wisnu_container"><h1>Hubungi Kami</h1></div>
+  </section>
+
+  <section class="wisnu_bagian">
+    <div class="wisnu_container">
+      <div class="wisnu_grid wisnu_grid_dua">
+        <div class="wisnu_kartu">
+          <h3>Informasi Toko</h3>
+          <p>📍 Jl. Contoh No. 12, Kota Contoh</p>
+          <p>📞 0812-3456-7890</p>
+          <p>✉️ halo@sweetbakery.com</p>
+          <p>🕒 Setiap hari, 08.00 - 20.00</p>
+        </div>
+
+        <form id="wisnu_form_kontak" class="wisnu_kartu" novalidate>
+          <h3>Kirim Pesan</h3>
+
+          <label for="wisnu_nama">Nama</label>
+          <input type="text" id="wisnu_nama" placeholder="Nama lengkap">
+          <span class="wisnu_error" id="wisnu_error_nama"></span>
+
+          <label for="wisnu_email">Email</label>
+          <input type="email" id="wisnu_email" placeholder="email@contoh.com">
+          <span class="wisnu_error" id="wisnu_error_email"></span>
+
+          <label for="wisnu_pesan">Pesan</label>
+          <textarea id="wisnu_pesan" rows="5" placeholder="Tulis pesanmu..."></textarea>
+          <span class="wisnu_error" id="wisnu_error_pesan"></span>
+
+          <button type="submit" class="wisnu_tombol">Kirim Pesan</button>
+          <p id="wisnu_sukses"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer id="wisnu_footer">
+    <p>&copy; 2026 SweetBakery. Semua hak dilindungi.</p>
+  </footer>
+  <button id="wisnu_ke_atas" aria-label="Kembali ke atas">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produk - SweetBakery</title>
+  <link rel="icon" href="img/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="wisnu_header">
+    <div class="wisnu_container wisnu_navbar">
+      <a href="index.html" class="wisnu_logo"><img src="img/logo.png" alt="Logo SweetBakery" class="wisnu_logo_img"><span>SweetBakery</span></a>
+      <button id="wisnu_tombol_menu" aria-label="Buka menu">☰</button>
+      <nav id="wisnu_menu">
+        <a href="index.html">Beranda</a>
+        <a href="tentang.html">Tentang</a>
+        <a href="produk.html" class="wisnu_aktif">Produk</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="berita.html">Berita</a>
+        <a href="faq.html">FAQ</a>
+        <a href="kontak.html">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="wisnu_judul_halaman">
+    <div class="wisnu_container"><h1>Produk Kami</h1></div>
+  </section>
+
+  <section class="wisnu_bagian">
+    <div class="wisnu_container">
+      <div class="wisnu_filter">
+        <button class="wisnu_filter_btn wisnu_aktif" data-kategori="semua">Semua</button>
+        <button class="wisnu_filter_btn" data-kategori="kue">Kue</button>
+        <button class="wisnu_filter_btn" data-kategori="camilan">Camilan</button>
+      </div>
+      <div class="wisnu_grid">
+        <div class="wisnu_kartu wisnu_item" data-kategori="kue"><img class="wisnu_gambar" src="img/kue-ulang-tahun.png" alt="Kue Ulang Tahun"><h3>Kue Ulang Tahun</h3><p>Mulai Rp 150.000</p></div>
+        <div class="wisnu_kartu wisnu_item" data-kategori="kue"><img class="wisnu_gambar" src="img/strawberry-cake.png" alt="Strawberry Cake"><h3>Strawberry Cake</h3><p>Rp 120.000</p></div>
+        <div class="wisnu_kartu wisnu_item" data-kategori="kue"><img class="wisnu_gambar" src="img/cheesecake.png" alt="Cheesecake"><h3>Cheesecake</h3><p>Rp 130.000</p></div>
+        <div class="wisnu_kartu wisnu_item" data-kategori="camilan"><img class="wisnu_gambar" src="img/brownies.png" alt="Brownies Cokelat"><h3>Brownies Cokelat</h3><p>Rp 45.000</p></div>
+        <div class="wisnu_kartu wisnu_item" data-kategori="camilan"><img class="wisnu_gambar" src="img/cupcake.png" alt="Cupcake Mix"><h3>Cupcake Mix</h3><p>Rp 60.000</p></div>
+        <div class="wisnu_kartu wisnu_item" data-kategori="camilan"><img class="wisnu_gambar" src="img/cookies.png" alt="Cookies Toples"><h3>Cookies Toples</h3><p>Rp 55.000</p></div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="wisnu_footer">
+    <p>&copy; 2026 SweetBakery. Semua hak dilindungi.</p>
+  </footer>
+  <button id="wisnu_ke_atas" aria-label="Kembali ke atas">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
